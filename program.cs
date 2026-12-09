@@ -6,7 +6,7 @@ namespace LearningGit
     {
         static void Main (string[] args)
         {
-            Console.WriteLine("Hello woldr");
+            Console.WriteLine("Hello wold");
         }
     }
 }
